@@ -1,0 +1,14 @@
+/* Specific styles for App, mostly handled by index.css and component css */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+.portfolio-section {
+  padding-top: 2rem;
+}

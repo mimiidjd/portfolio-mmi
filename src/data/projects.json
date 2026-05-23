@@ -1,0 +1,438 @@
+[
+  {
+    "id": "immersion-citroen",
+    "year": "1ère année",
+    "title": "Immersion Marketing & Audit chez Citroën",
+    "shortDescription": "Audit concurrentiel, recommandation stratégique et modération sur les réseaux sociaux.",
+    "tags": ["Comprendre", "Concevoir", "Exprimer", "Entreprendre"],
+    "mission": {
+      "role": "Stagiaire Marketing",
+      "tools": ["AgoraPulse", "Izi Flow"],
+      "competencesVisees": ["Audit", "Stratégie Digitale", "Modération", "CRM"]
+    },
+    "introTexte": "Audit et recommandation stratégique dans le cadre d'un stage de trois semaines au sein du service marketing de CFAO Motors à La Réunion.",
+    "analyse": [
+      "Audit concurrentiel des réseaux sociaux d'acteurs majeurs (Renault, Caillé)",
+      "Formulation d'une recommandation stratégique (production de contenus vidéos locaux)",
+      "Modération quotidienne via l'outil centralisé AgoraPulse",
+      "Observation de la gestion des contacts via le CRM interne Izi Flow"
+    ],
+    "context": "En février 2024, j'ai effectué un stage au service marketing de CFAO Motors. L'enjeu principal de ma mission était de repenser la communication digitale de la marque Citroën afin de rajeunir son image auprès du public local, tout en adoptant un ton institutionnel et bienveillant pour la modération.",
+    "solution": "J'ai mené un audit concurrentiel approfondi qui m'a conduite à formuler une recommandation stratégique lors d'une restitution orale : privilégier des contenus vidéos ancrés dans le territoire. En parallèle, j'ai géré la modération, orientant les utilisateurs vers nos équipes commerciales sans jamais communiquer les tarifs publiquement.",
+    "bilanCritique": "Cette première immersion en entreprise m'a permis d'acquérir la posture professionnelle attendue et de m'adapter rapidement aux outils métiers d'un grand groupe. Toutefois, avec le recul, mon audit reposait principalement sur des observations visuelles qualitatives. Aujourd'hui, j'appuierais ma recommandation sur la vidéo locale avec une analyse chiffrée (KPIs, taux d'engagement) pour être beaucoup plus convaincante.",
+    "validationAC": [
+      { "competence": "Comprendre", "code": "AC11.01", "intitule": "Présenter une organisation, ses activités et son environnement" },
+      { "competence": "Comprendre", "code": "AC11.02", "intitule": "Évaluer un dispositif interactif existant en s'appuyant sur des guides de bonnes pratiques" },
+      { "competence": "Comprendre", "code": "AC11.04", "intitule": "Analyser des formes médiatiques et leur sémiotique" },
+      { "competence": "Comprendre", "code": "AC11.05", "intitule": "Identifier les cibles (critères socio-économiques, démographiques...)" },
+      { "competence": "Concevoir", "code": "AC12.03", "intitule": "Proposer une recommandation marketing (cibles, objectifs, points de contact)" },
+      { "competence": "Concevoir", "code": "AC12.04", "intitule": "Proposer une stratégie de communication" },
+      { "competence": "Exprimer", "code": "AC13.01", "intitule": "Ecrire pour les médias numériques" },
+      { "competence": "Exprimer", "code": "AC13.06", "intitule": "Optimiser les médias en fonction de leurs usages et supports de diffusion" },
+      { "competence": "Entreprendre", "code": "AC15.01", "intitule": "Gérer un projet avec une méthode classique" },
+      { "competence": "Entreprendre", "code": "AC15.02", "intitule": "Budgéter un projet et suivre sa rentabilité" },
+      { "competence": "Entreprendre", "code": "AC15.06", "intitule": "Interagir au sein des organisations" },
+      { "competence": "Entreprendre", "code": "AC15.07", "intitule": "Produire un message écrit ou oral professionnel" }
+    ],
+    "visualProofs": {
+      "mainMockup": "/assets/projects/immersion-citroen/main-mockup.png",
+      "gallery": []
+    }
+  },
+  {
+    "id": "maquettage-newsletter-citroen",
+    "year": "1ère année",
+    "title": "Maquettage Newsletter Interne - Stage Citroën",
+    "shortDescription": "Conception de l'interface (UI) d'une nouvelle newsletter interne.",
+    "tags": ["Concevoir", "Exprimer"],
+    "mission": {
+      "role": "UI Designer",
+      "tools": ["Figma", "Retouche d'images"],
+      "competencesVisees": ["UI Design", "Wireframing", "Respect Charte Graphique"]
+    },
+    "introTexte": "Maquettage d'une newsletter interne visant à harmoniser la communication entre les concessions CFAO Motors.",
+    "analyse": [
+      "Création de wireframes pour structurer l'information",
+      "Maquettage UI sur Figma selon le brand book",
+      "Retouche et compression optimisée des médias"
+    ],
+    "context": "En février 2024, la direction de CFAO Motors à La Réunion a identifié un besoin crucial d'harmoniser la communication interne. L'objectif était de concevoir l'interface (UI) d'une nouvelle newsletter pour centraliser les informations stratégiques.",
+    "solution": "J'ai conçu des wireframes puis maquetté l'interface sur Figma de manière autonome, en respectant rigoureusement le brand book de Stellantis (utilisation du rouge éclatant). J'ai également retravaillé et compressé tous les médias pour garantir un affichage rapide sur les messageries et mobiles.",
+    "bilanCritique": "Cette mission confirme l'acquisition de mes compétences en conception visuelle. Toutefois, j'avais pensé cette interface comme une page web classique. Aujourd'hui, avec mes compétences en développement, je simplifierais le design pour garantir une parfaite compatibilité avec des messageries capricieuses comme Outlook.",
+    "validationAC": [
+      { "competence": "Concevoir", "code": "AC12.01", "intitule": "Concevoir un produit ou un service en terme d'usage et de fonctionnalité" },
+      { "competence": "Concevoir", "code": "AC12.02", "intitule": "Construire la proposition de valeur d'un produit ou d'un service" },
+      { "competence": "Exprimer", "code": "AC13.02", "intitule": "Produire des pistes graphiques et des planches d'inspiration" },
+      { "competence": "Exprimer", "code": "AC13.03", "intitule": "Créer, composer et retoucher des visuels" },
+      { "competence": "Exprimer", "code": "AC13.05", "intitule": "Designer une interface web (wireframes, UI)" }
+    ],
+    "visualProofs": {
+      "mainMockup": "/assets/projects/maquettage-newsletter/main-mockup.png",
+      "gallery": []
+    }
+  },
+  {
+    "id": "affiche-cot-reunion",
+    "year": "1ère année",
+    "title": "Affiche Créative - COT Réunion",
+    "shortDescription": "Conception d'une affiche publicitaire fictive pour la marque locale COT.",
+    "tags": ["Concevoir", "Exprimer"],
+    "mission": {
+      "role": "Designer Graphique",
+      "tools": ["Adobe Illustrator", "Moodboards"],
+      "competencesVisees": ["Communication Visuelle", "Composition", "Grille Typographique"]
+    },
+    "introTexte": "Création de A à Z d'une affiche publicitaire pour COT, célèbre marque de boissons réunionnaise, afin d'étudier les codes de la communication imprimée.",
+    "analyse": [
+      "Définition de pistes graphiques et de moodboards",
+      "Structuration de la proposition de valeur du produit",
+      "Création et composition vectorielle sur Illustrator",
+      "Retouche précise pour respecter l'identité de marque"
+    ],
+    "context": "Dans le cadre de ma première année de formation en BUT MMI, j'ai eu pour projet de concevoir une affiche publicitaire fictive. L'objectif de cet exercice pratique était de maîtriser les codes de la communication visuelle locale et de comprendre comment transmettre un message percutant via un support imprimé traditionnel.",
+    "solution": "Avant la création pure, j'ai élaboré des moodboards pour définir l'axe créatif. J'ai ensuite utilisé Adobe Illustrator pour composer l'affiche, en prêtant une attention particulière à la hiérarchie visuelle, à l'équilibre de la grille typographique et à la retouche des visuels finaux pour obtenir un rendu fidèle à la marque.",
+    "bilanCritique": "Ce projet m'a permis de valider une solide maîtrise technique des logiciels de création. Néanmoins, avec un œil plus aguerri, je constate que la lisibilité de l'affiche à distance n'était pas optimale. Si je devais le refaire, je travaillerais beaucoup plus finement les contrastes de couleurs et les choix typographiques.",
+    "validationAC": [
+      { "competence": "Concevoir", "code": "AC12.01", "intitule": "Concevoir un produit ou un service en terme d'usage et de fonctionnalité" },
+      { "competence": "Concevoir", "code": "AC12.02", "intitule": "Construire la proposition de valeur d'un produit ou d'un service" },
+      { "competence": "Exprimer", "code": "AC13.02", "intitule": "Produire des pistes graphiques et des planches d'inspiration" },
+      { "competence": "Exprimer", "code": "AC13.03", "intitule": "Créer, composer et retoucher des visuels" }
+    ],
+    "visualProofs": {
+      "mainMockup": "/assets/projects/affiche-cot/main-mockup.jpg",
+      "gallery": [
+        "/assets/projects/affiche-cot/gallery-1.png"
+      ]
+    }
+  },
+  {
+    "id": "site-commande-comorien",
+    "year": "1ère année",
+    "title": "Site de Commande Restaurant Comorien",
+    "shortDescription": "Développement PHP/SQL d'une plateforme de commande en ligne avec back-office.",
+    "tags": ["Exprimer", "Développer"],
+    "mission": {
+      "role": "Développeur Full-Stack",
+      "tools": ["PHP", "SQL", "Canva"],
+      "competencesVisees": ["Développement Back-End", "Base de données", "UI Design"]
+    },
+    "introTexte": "Conception et développement de A à Z d'un site web de commande dynamique pour un restaurant comorien fictif, incluant un espace d'administration.",
+    "analyse": [
+      "Maquettage UI/UX complet sur Canva",
+      "Modélisation de la base de données relationnelle",
+      "Développement back-end en PHP natif",
+      "Création d'un back-office sécurisé"
+    ],
+    "context": "À la fin de ma première année en BUT MMI, j'ai eu pour projet de concevoir un site web dynamique. L'objectif était de créer une plateforme fonctionnelle permettant aux clients de commander en ligne, tout en offrant au gérant un outil simple pour suivre son activité.",
+    "solution": "J'ai d'abord réalisé une maquette sur Canva afin de définir l'ergonomie. Pour la partie technique, j'ai programmé l'ensemble du site en PHP et SQL, permettant de générer des pages interactives depuis une base de données robuste. Les commandes s'affichent en temps réel sur une interface d'administration sécurisée.",
+    "bilanCritique": "Ce projet, mené sans IA, m'a permis de valider une réelle aisance en développement back-end. Le fait d'avoir conçu une maquette au préalable a été un atout majeur. Cependant, le code PHP natif manquait de structure. Si c'était à refaire, j'utiliserais une architecture MVC pour mieux organiser mes fichiers.",
+    "validationAC": [
+      { "competence": "Exprimer", "code": "AC13.05", "intitule": "Designer une interface web (wireframes, UI)" },
+      { "competence": "Développer", "code": "AC14.02", "intitule": "Produire des pages Web fluides incluant un balisage sémantique efficace et des interactions simples" },
+      { "competence": "Développer", "code": "AC14.03", "intitule": "Générer des pages Web à partir de données structurées" },
+      { "competence": "Développer", "code": "AC14.05", "intitule": "Modéliser les données d'une application Web" }
+    ],
+    "visualProofs": {
+      "mainMockup": "/assets/projects/site-commande-comorien/main-mockup.png",
+      "gallery": []
+    }
+  },
+  {
+    "id": "site-vitrine-confidentiel",
+    "year": "1ère année",
+    "title": "Site Vitrine pour une Marque Confidentielle - Stage Citroën",
+    "shortDescription": "Création d'un site vitrine sous WordPress dans un environnement local sécurisé.",
+    "tags": ["Développer"],
+    "mission": {
+      "role": "Intégrateur Web",
+      "tools": ["WordPress", "Elementor", "Serveur Local"],
+      "competencesVisees": ["Déploiement", "CMS", "Sécurité"]
+    },
+    "introTexte": "Conception et déploiement d'un site vitrine complet pour préparer le lancement d'une nouvelle marque automobile à La Réunion, en toute confidentialité.",
+    "analyse": [
+      "Configuration d'un serveur local sécurisé",
+      "Intégration des maquettes via WordPress et Elementor",
+      "Préparation de la migration vers l'hébergement final"
+    ],
+    "context": "Lors de mon stage chez CFAO Motors en février 2024, on m'a confié la réalisation d'un site vitrine pour une marque automobile encore confidentielle. L'enjeu principal était de préparer la présence en ligne en garantissant une discrétion absolue avant le lancement officiel.",
+    "solution": "Pour éviter toute fuite de données, j'ai pris l'initiative de configurer un serveur local directement sur ma machine. Dans cet environnement fermé et sécurisé, j'ai pu créer et personnaliser l'ensemble des pages web en utilisant le CMS WordPress couplé à Elementor, jusqu'à la préparation de la mise en ligne.",
+    "bilanCritique": "Cette mission m'a prouvé mon autonomie technique, notamment sur la gestion des environnements de développement. Avec le recul, l'utilisation d'Elementor a généré un code source relativement lourd. Aujourd'hui, je coderais moi-même des composants sur-mesure pour optimiser les performances de chargement.",
+    "validationAC": [
+      { "competence": "Développer", "code": "AC14.01", "intitule": "Exploiter de manière autonome un environnement de développement efficace et productif" },
+      { "competence": "Développer", "code": "AC14.04", "intitule": "Mettre en ligne une application Web en utilisant une solution d'hébergement standard" },
+      { "competence": "Développer", "code": "AC14.06", "intitule": "Déployer et personnaliser une application Web en utilisant un CMS ou un framework MVC" }
+    ],
+    "visualProofs": {
+      "mainMockup": "/assets/projects/site-vitrine-confidentiel/main-mockup.png",
+      "gallery": []
+    }
+  },
+  {
+    "id": "emailing-freelance",
+    "year": "2ème année",
+    "title": "Emailing (freelance) - Agence de Communication",
+    "shortDescription": "Intégration HTML de campagnes d'emailing complexes pour une agence spécialisée en santé.",
+    "tags": ["Développer", "Entreprendre"],
+    "mission": {
+      "role": "Intégratrice Web Freelance",
+      "tools": ["HTML Tabulaire", "ChatGPT (Débogage)"],
+      "competencesVisees": ["Intégration Emailing", "Délivrabilité", "Gestion de l'urgence"]
+    },
+    "introTexte": "Mission de sous-traitance pour le compte d'une agence de communication spécialisée dans le domaine de la santé, consistant à intégrer techniquement des campagnes d'emailing.",
+    "analyse": [
+      "Analyse de maquettes graphiques complexes",
+      "Développement exclusif en HTML tabulaire imbriqué",
+      "Optimisation rigoureuse du poids des images",
+      "Débogage ciblé avec l'assistance de ChatGPT"
+    ],
+    "context": "Au cours de ma deuxième année, j'ai travaillé en tant qu'intégratrice web freelance pour une agence de santé. La difficulté principale résidait dans le flux de travail : des maquettes complexes et techniquement inadaptées aux exigences des clients mails m'étaient livrées à la dernière minute, sans possibilité de modifier le design.",
+    "solution": "N'ayant aucune marge de manœuvre, j'ai dû redoubler d'ingéniosité pour rendre ces interfaces fonctionnelles. J'ai codé les emails exclusivement en HTML tabulaire avec des tableaux imbriqués pour forcer la stabilité d'affichage sur des clients comme Outlook. Face à la rigidité du langage et au manque de temps, j'ai utilisé ChatGPT comme tuteur ciblé pour déboguer mon code rapidement, tout en optimisant le poids de chaque image pour assurer une délivrabilité maximale.",
+    "bilanCritique": "Ce projet a validé ma capacité d'exécution technique sous une forte pression. Toutefois, si je devais collaborer à nouveau sur ce format, j'imposerais un brief technique en amont avec les graphistes pour leur expliquer les contraintes strictes de l'emailing avant la création de toute maquette, et j'intégrerais un outil de test automatisé pour gagner du temps.",
+    "validationAC": [
+      { "competence": "Développer", "code": "AC24.01", "intitule": "Produire des pages et applications Web responsives" },
+      { "competence": "Développer", "code": "AC24.05", "intitule": "Optimiser une application web en termes de référencement et de temps de chargement" },
+      { "competence": "Entreprendre", "code": "AC25.01", "intitule": "Gérer un projet avec une méthode d'amélioration continue par exemple une méthode agile" },
+      { "competence": "Entreprendre", "code": "AC25.04", "intitule": "Collaborer au sein des organisations" },
+      { "competence": "Entreprendre", "code": "AC25.05", "intitule": "Maitriser les codes des productions écrites et orales professionnelles" }
+    ],
+    "visualProofs": {
+      "mainMockup": "/assets/projects/emailing-freelance/main-mockup.png",
+      "gallery": [
+        "/assets/projects/emailing-freelance/gallery-1.png"
+      ]
+    },
+    "iaEvaluation": {
+      "used": true,
+      "inspiration": "Aucune, les maquettes étant déjà imposées par les graphistes.",
+      "optimization": "Assistance au débogage du code HTML tabulaire.",
+      "reflection": "Face à la rigidité du langage et au manque de temps, l'IA a joué un rôle de tuteur ciblé très efficace pour identifier et corriger les erreurs de structure."
+    }
+  },
+  {
+    "id": "agent-ia-llama",
+    "year": "2ème année",
+    "title": "Application Agent IA - Llama & n8n",
+    "shortDescription": "Conception d'un agent intelligent d'automatisation générant des recettes de cuisine avec Llama et n8n.",
+    "tags": ["Comprendre", "Développer"],
+    "mission": {
+      "role": "Développeur IA & Workflows",
+      "tools": ["n8n", "API Llama", "JSON"],
+      "competencesVisees": ["Intégration d'API", "Automatisation", "Prompt Engineering"]
+    },
+    "introTexte": "Exploration du domaine de l'intelligence artificielle générative et de l'automatisation des flux de travail à travers la création d'un agent culinaire.",
+    "analyse": [
+      "Modélisation de l'architecture de la donnée",
+      "Paramétrage des nœuds sur n8n",
+      "Connexion et requêtage de l'API Llama",
+      "Traitement de données automatisé"
+    ],
+    "context": "Au cours de ma deuxième année, j'ai souhaité explorer l'automatisation liée à l'IA générative. De manière totalement autonome, j'ai conçu un agent intelligent capable de traiter une simple liste d'ingrédients fournie en entrée pour générer automatiquement des recettes de cuisine complètes.",
+    "solution": "J'ai opéré exclusivement depuis la plateforme d'automatisation n8n. J'ai modélisé l'architecture de la donnée, paramétré les différents nœuds, puis formulé la requête pour l'envoyer à l'API du modèle open source Llama. Ce projet m'a permis de me concentrer purement sur la logique d'intégration d'API et la stratégie technologique.",
+    "bilanCritique": "Cette réalisation a confirmé mes compétences dans la gestion de workflows. Toutefois, si c'était à refaire, j'affinerais mes prompts pour forcer l'IA à renvoyer des données strictement structurées (format JSON). Au lieu d'un simple bloc de texte brut, cela permettrait de l'envoyer automatiquement par email ou de l'injecter proprement dans une base de données.",
+    "validationAC": [
+      { "competence": "Comprendre", "code": "AC21.01", "intitule": "Analyser la stratégie de communication ou marketing d'un acteur, d'une organisation" },
+      { "competence": "Comprendre", "code": "AC21.03", "intitule": "Traiter des données avec des outils statistiques pour faciliter leur analyse et leur exploitation" },
+      { "competence": "Développer", "code": "AC24.02", "intitule": "Mettre en place ou développer un back office" },
+      { "competence": "Développer", "code": "AC24.04", "intitule": "Modéliser les traitements d'une application Web" }
+    ],
+    "visualProofs": {
+      "mainMockup": "/assets/projects/agent-ia-llama/main-mockup.png",
+      "gallery": []
+    },
+    "iaEvaluation": {
+      "used": true,
+      "inspiration": "L'IA est au cœur même du projet, utilisée pour la génération dynamique de contenu culinaire.",
+      "optimization": "Réflexion sur l'intégration d'API (Llama) au sein d'un workflow automatisé (n8n).",
+      "reflection": "J'ai réalisé que la qualité du prompt est cruciale. Actuellement basique, le prompt devrait être affiné pour forcer des réponses structurées en JSON afin d'exploiter la donnée industriellement."
+    }
+  },
+  {
+    "id": "jeu-tank-unity",
+    "year": "2ème année",
+    "title": "Jeu de Tank 3D - Unity",
+    "shortDescription": "Création d'un jeu vidéo 3D de A à Z avec Unity et programmation en C#.",
+    "tags": ["Concevoir", "Développer"],
+    "mission": {
+      "role": "Développeur Jeu Vidéo",
+      "tools": ["Unity 3D", "C#", "ChatGPT"],
+      "competencesVisees": ["Game Design", "Programmation Orientée Objet", "Interactions Temps Réel"]
+    },
+    "introTexte": "Conception et développement complet d'un jeu vidéo d'action en 3D, alliant gestion de l'interface utilisateur et programmation de la physique de jeu.",
+    "analyse": [
+      "Définition des règles du jeu et game design",
+      "Conception ergonomique de l'interface et des menus",
+      "Programmation C# (déplacements, tirs, collisions)",
+      "Débogage et résolution d'erreurs avec l'IA"
+    ],
+    "context": "En deuxième année, je me suis lancé le défi de créer un jeu vidéo de tank de A à Z sur le moteur Unity 3D. L'objectif était de livrer un jeu complet et jouable, en gérant à la fois l'aspect visuel (interfaces) et la logique de code sous-jacente.",
+    "solution": "J'ai commencé par définir les règles et concevoir une interface aux menus intuitifs. Sur le plan technique, j'ai tout codé en C#. J'ai programmé les déplacements, le système de tir et les collisions de tanks en temps réel. Étant novice sur Unity, je me suis appuyé sur ChatGPT pour m'aider à trouver et corriger mes erreurs de code, ce qui m'a permis d'assimiler la logique de développement interactif.",
+    "bilanCritique": "Ce projet a prouvé ma capacité à mener à bien le développement d'un jeu fonctionnel. Cependant, avec le recul, l'architecture de mon code n'était pas optimale : certains scripts géraient beaucoup trop de responsabilités. Si c'était à refaire, j'appliquerais une séparation des responsabilités plus stricte pour rendre le code plus propre, modulaire et maintenable.",
+    "validationAC": [
+      { "competence": "Concevoir", "code": "AC22.01", "intitule": "Co-concevoir un produit ou un service (proposition de valeur, fonctionnalités...)" },
+      { "competence": "Concevoir", "code": "AC22.02", "intitule": "Produire une recommandation ergonomique à partir des tests utilisateurs" },
+      { "competence": "Développer", "code": "AC24.03", "intitule": "Intégrer, produire ou développer des interactions riches ou des dispositifs interactifs" }
+    ],
+    "visualProofs": {
+      "mainMockup": "/assets/projects/jeu-tank-unity/main-mockup.png",
+      "gallery": [
+        "/assets/projects/jeu-tank-unity/gallery-1.png",
+        "/assets/projects/jeu-tank-unity/gallery-2.png"
+      ]
+    },
+    "iaEvaluation": {
+      "used": true,
+      "inspiration": "Le concept du jeu de tank a été imaginé indépendamment.",
+      "optimization": "Utilisation de ChatGPT pour le débogage et l'apprentissage de la syntaxe C# spécifique à Unity.",
+      "reflection": "En tant que novice sur Unity, l'IA a agi comme un mentor technique, m'aidant à débloquer des erreurs de compilation et à comprendre la logique de l'outil."
+    }
+  },
+  {
+    "id": "podcast-chevre",
+    "year": "2ème année",
+    "title": "Podcast Animé \"La Chèvre de Monsieur Seguin\"",
+    "shortDescription": "Création d'une identité visuelle et d'animations de secours pour un podcast vidéo.",
+    "tags": ["Exprimer"],
+    "mission": {
+      "role": "Motion Designer & Directrice Artistique",
+      "tools": ["Canva", "Scénarisation", "Motion Design"],
+      "competencesVisees": ["Direction Artistique", "Gestion de crise", "Animation 2D"]
+    },
+    "introTexte": "Sauvetage créatif d'un projet de groupe suite à un échec technique lors d'un tournage vidéo.",
+    "analyse": [
+      "Réécriture et adaptation du scénario",
+      "Définition d'une nouvelle charte graphique en urgence",
+      "Création d'illustrations et d'iconographies",
+      "Production d'animations en motion design"
+    ],
+    "context": "En deuxième année, lors d'un travail de groupe, nous devions réaliser un podcast vidéo sur le conte 'La Chèvre de Monsieur Seguin'. Malheureusement, après le tournage, nous avons constaté que la vidéo filmée avec un smartphone était inexploitable (qualité mauvaise).",
+    "solution": "Pour sauver notre travail, j'ai pris l'initiative de pivoter complètement de format. J'ai imaginé et écrit une nouvelle approche narrative pour raconter l'histoire différemment. J'ai ensuite défini une identité visuelle inédite et produit l'intégralité des animations en motion design sur Canva pour remplacer la vidéo initiale.",
+    "bilanCritique": "Bien que la partie captation vidéo de départ ait échoué, ce projet est partiellement acquis car il m'a permis de prouver ma réactivité et ma capacité à improviser une direction artistique de secours viable. Avec le recul, le manque d'organisation technique initiale nous a pénalisés. Si c'était à refaire, j'imposerais des tests caméras rigoureux plusieurs jours avant le tournage définitif.",
+    "validationAC": [
+      { "competence": "Exprimer", "code": "AC23.02", "intitule": "Définir une iconographie (illustrations, photographies, vidéos)" },
+      { "competence": "Exprimer", "code": "AC23.03", "intitule": "Créer et décliner une identité visuelle (charte graphique)" },
+      { "competence": "Exprimer", "code": "AC23.04", "intitule": "Imaginer, écrire et scénariser en vue d'une communication multimédia ou transmédia" },
+      { "competence": "Exprimer", "code": "AC23.06", "intitule": "Élaborer et produire des animations, des designs sonores, effets spéciaux, etc." }
+    ],
+    "visualProofs": {
+      "mainMockup": "/assets/projects/podcast-chevre/main-mockup.png",
+      "gallery": []
+    },
+    "iaEvaluation": {
+      "used": false
+    }
+  },
+  {
+    "id": "agence-grenadine",
+    "year": "3ème année",
+    "title": "Agence Grenadine - Substitution de stage",
+    "shortDescription": "Création d'une agence web en binôme avec obtention du statut étudiant-entrepreneur.",
+    "tags": ["Entreprendre"],
+    "mission": {
+      "role": "Co-fondatrice & Entrepreneure",
+      "tools": ["WordPress", "Direction Artistique", "IA (Structuration)"],
+      "competencesVisees": ["Création d'entreprise", "Pitch", "Stratégie Commerciale"]
+    },
+    "introTexte": "Lancement d'une agence de communication locale en tant que substitution de stage, validé par le jury Pépite.",
+    "analyse": [
+      "Définition du nom, statut juridique et modèle économique",
+      "Création de la direction artistique et des supports",
+      "Développement du site vitrine sous WordPress",
+      "Pitch et défense du projet devant un jury d'experts"
+    ],
+    "context": "Actuellement en troisième année, j'ai fait le choix de remplacer mon stage classique par la création d'une véritable agence web en binôme. Notre objectif : accompagner les petits commerçants locaux dans leur transition numérique. Pour légitimer cette démarche, nous avons défendu notre projet devant un jury Pépite et obtenu le statut d'étudiant-entrepreneur.",
+    "solution": "Nous avons tout construit de A à Z. J'ai piloté la direction artistique en concevant notre identité, nos cartes de visite pour la prospection, ainsi que les maquettes de notre site internet (actuellement en cours de finalisation sur WordPress). En parallèle, nous avons structuré un modèle économique clair. J'ai par ailleurs utilisé l'IA pour m'aider à affiner et structurer nos arguments de vente commerciaux.",
+    "bilanCritique": "Ce projet entrepreneurial prouve ma capacité à piloter la création d'une entreprise. Toutefois, je réalise aujourd'hui que nous avons passé beaucoup trop de temps à perfectionner notre propre image (logo, site web) au détriment de la recherche de clients. Si c'était à refaire, je commencerais à prospecter sur le terrain dès la première semaine avec une offre minimaliste, sans attendre que tout soit parfait.",
+    "validationAC": [
+      { "competence": "Entreprendre", "code": "AC35.01", "intitule": "Piloter un produit, un service ou une équipe" },
+      { "competence": "Entreprendre", "code": "AC35.03", "intitule": "Concevoir un projet d'entreprise innovante en définissant le nom, l'identité, la forme juridique et le ton" },
+      { "competence": "Entreprendre", "code": "AC35.04", "intitule": "Défendre un projet de manière convaincante" }
+    ],
+    "visualProofs": {
+      "mainMockup": "/assets/projects/agence-grenadine/main-mockup.png",
+      "gallery": []
+    },
+    "iaEvaluation": {
+      "used": true,
+      "inspiration": "Génération de pistes pour structurer le discours commercial.",
+      "optimization": "Aide à la formulation des arguments de vente pour convaincre les commerçants locaux.",
+      "reflection": "L'IA a été un véritable assistant commercial. Elle m'a permis de prendre du recul sur mon offre technique et de la traduire en bénéfices clairs et structurés pour mes futurs clients."
+    }
+  },
+  {
+    "id": "site-solea",
+    "year": "3ème année",
+    "title": "Site Web Soléa - Bootcamp D2E",
+    "shortDescription": "Accompagnement numérique et conception web pour un centre holistique dédié à l'endométriose.",
+    "tags": ["Développer", "Entreprendre"],
+    "mission": {
+      "role": "Développeuse Web & Consultante",
+      "tools": ["CMS", "Hébergement", "IA Stitch"],
+      "competencesVisees": ["Développement Web", "Gestion de projet", "UX/UI Design"]
+    },
+    "introTexte": "Mission de conseil et de développement technique dans le cadre du Bootcamp D2E pour une entrepreneuse dans le domaine de la santé.",
+    "analyse": [
+      "Conseil en image de marque rassurante",
+      "Conception UX/UI de maquettes via l'IA Stitch",
+      "Développement futur sur CMS (optimisation SEO)",
+      "Gestion de l'hébergement sécurisé et mise en ligne"
+    ],
+    "context": "Actuellement en troisième année, je participe au Bootcamp D2E où j'accompagne une entrepreneuse dans le domaine de la santé. Mon rôle est de l'aider à lancer la présence numérique de son futur centre holistique, spécialisé dans l'accompagnement de l'endométriose. Je la conseille d'abord sur son image de marque pour créer un univers visuel rassurant et professionnel pour ses futures patientes.",
+    "solution": "En ce moment, je suis en pleine réalisation des maquettes de son futur site web. Pour m'inspirer et concevoir les meilleures interfaces, j'utilise l'intelligence artificielle Stitch. La prochaine étape sera de développer le site de A à Z en utilisant un CMS. Techniquement, je prévois de me concentrer sur la qualité globale : l'optimisation du référencement naturel, la création d'interactions fluides et la vitesse de chargement. Enfin, je gérerai la mise en ligne sur un hébergement sécurisé. Tout au long du projet, je dois expliquer et défendre mes choix techniques devant la cliente.",
+    "bilanCritique": "Ce projet, bien qu'il soit toujours en cours, valide déjà ma capacité à piloter un projet web complet, de la conception au futur déploiement. Cependant, avec le recul sur notre phase de maquettage actuelle, je remarque que nous imaginons le parcours des utilisatrices en nous basant surtout sur nos intuitions. Avant de commencer le développement sur le CMS, je vais essayer de mettre en place des tests de nos maquettes avec de vraies patientes. Cela permettra de vérifier si la navigation rassure réellement ces femmes et répond à leurs besoins spécifiques.",
+    "validationAC": [
+      { "competence": "Développer", "code": "AC34.03", "intitule": "Développer des dispositifs interactifs sophistiqués" },
+      { "competence": "Développer", "code": "AC34.05", "intitule": "Maitriser l'hébergement et le déploiement d'applications" },
+      { "competence": "Entreprendre", "code": "AC35.01", "intitule": "Piloter un produit, un service ou une équipe" },
+      { "competence": "Entreprendre", "code": "AC35.02", "intitule": "Maîtriser la qualité en projet Web ou multimédia" }
+    ],
+    "visualProofs": {
+      "mainMockup": "/assets/projects/site-solea/main-mockup.png",
+      "gallery": []
+    },
+    "iaEvaluation": {
+      "used": true,
+      "inspiration": "Utilisation de l'IA Stitch pour générer des idées d'interfaces rassurantes et adaptées au domaine médical.",
+      "optimization": "Accélération de la phase de prototypage (maquettage) via l'IA.",
+      "reflection": "L'IA est un excellent outil pour débloquer l'inspiration visuelle (moodboards, layouts), mais elle ne remplace pas le besoin vital de tester les interfaces avec de vraies utilisatrices (patientes) pour valider l'expérience."
+    }
+  },
+  {
+    "id": "moka-barber",
+    "year": "3ème année",
+    "title": "MOKA Barber and More",
+    "shortDescription": "Identité visuelle et développement web complet pour un concept hybride premium.",
+    "tags": ["Développer", "Entreprendre"],
+    "mission": {
+      "role": "Chef de Projet & Développeuse",
+      "tools": ["WordPress", "Elementor", "SEO"],
+      "competencesVisees": ["Direction Artistique", "Développement Web", "SEO Local"]
+    },
+    "introTexte": "Prise en charge de la refonte de l'identité numérique de MOKA Barber and More dans le cadre de L'Agence Grenadine.",
+    "analyse": [
+      "Conceptualisation de la charte graphique premium",
+      "Développement d'un site One-Page 100% responsive",
+      "Structuration de l'architecture sémantique",
+      "Optimisation du référencement naturel (SEO local)"
+    ],
+    "context": "Dans le cadre du développement de L'Agence Grenadine, notre agence web, j'ai pris en charge la refonte de l'identité numérique de 'MOKA Barber and More', un concept hybride premium mêlant salon de coiffure/barbier et coffee shop à Antibes et Cannes. L'objectif était de traduire l'expérience physique du lieu en une plateforme digitale performante, tout en pilotant le projet de la conception jusqu'au déploiement.",
+    "solution": "J'ai défini toute la direction artistique et le ton de la marque (charte brute et minimaliste : Noir Charbon, Beige Crème, Blanc Pur). Ensuite, j'ai assuré l'intégration et le développement d'un site 'One-Page' via WordPress et Elementor. L'enjeu majeur était d'optimiser le SEO local en structurant le code pour différencier les deux salons géographiques, avec des animations fluides et un design 100% responsive.",
+    "bilanCritique": "Ce projet m'a permis de prouver ma capacité à piloter le développement technique d'un produit web complet. Avec le recul, je remarque que l'intégration des réservations se fait par de simples boutons vers une plateforme externe (Planity/Treatwell). Pour une V2, j'intégrerais une API de réservation en temps réel directement connectée au site pour fluidifier le parcours.",
+    "validationAC": [
+      { "competence": "Entreprendre", "code": "AC35.03", "intitule": "Concevoir un projet d'entreprise innovante en définissant le nom, l'identité, la forme juridique et le ton de la marque" },
+      { "competence": "Entreprendre", "code": "AC35.01", "intitule": "Piloter un produit, un service ou une équipe" },
+      { "competence": "Entreprendre", "code": "AC35.02", "intitule": "Maîtriser la qualité en projet Web ou multimédia" },
+      { "competence": "Développer", "code": "AC34.02", "intitule": "Développer à l'aide d'un framework de développement côté serveur" },
+      { "competence": "Développer", "code": "AC34.04", "intitule": "Concevoir et développer des composants logiciels, plugins ou extensions" }
+    ],
+    "visualProofs": {
+      "mainMockup": "/assets/projects/moka-barber/main-mockup.png",
+      "gallery": [
+        "/assets/projects/moka-barber/gallery-1.png"
+      ]
+    },
+    "link": "https://mokabarber.fr",
+    "iaEvaluation": {
+      "used": false
+    }
+  }
+]
