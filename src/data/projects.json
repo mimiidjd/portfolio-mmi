@@ -324,38 +324,43 @@
   {
     "id": "agence-grenadine",
     "year": "3ème année",
-    "title": "Agence Grenadine - Substitution de stage",
+    "title": "Création de l'Agence Grenadine (Le pivot stratégique)",
     "shortDescription": "Création d'une agence web en binôme avec obtention du statut étudiant-entrepreneur.",
-    "tags": ["Entreprendre"],
+    "tags": ["Entreprendre", "Développer"],
     "mission": {
       "role": "Co-fondatrice & Entrepreneure",
-      "tools": ["WordPress", "Direction Artistique", "IA (Structuration)"],
-      "competencesVisees": ["Création d'entreprise", "Pitch", "Stratégie Commerciale"]
+      "tools": ["WordPress", "Figma", "Stitch (IA)"],
+      "competencesVisees": ["Création d'entreprise", "Identité Visuelle", "Hébergement & Déploiement"]
     },
-    "introTexte": "Lancement d'une agence de communication locale en tant que substitution de stage, validé par le jury Pépite.",
+    "introTexte": "Co-fondation d'une agence digitale ciblant les commerçants locaux, de la création de la marque au pivot stratégique vers L'Agence Grenadine dans le cadre de ma substitution de stage.",
     "analyse": [
-      "Définition du nom, statut juridique et modèle économique",
-      "Création de la direction artistique et des supports",
-      "Développement du site vitrine sous WordPress",
-      "Pitch et défense du projet devant un jury d'experts"
+      "Conception initiale de la marque B&M Digital (logo, maquettes)",
+      "Audit stratégique et décision de pivoter suite à la saturation du nom et une DA trop sombre/inadaptée",
+      "Création de la nouvelle identité visuelle L'Agence Grenadine (DA brute, minimaliste et chaleureuse rouge pourpre)",
+      "Gestion technique de l'hébergement et du déploiement du site sous WordPress"
     ],
-    "context": "Actuellement en troisième année, j'ai fait le choix de remplacer mon stage classique par la création d'une véritable agence web en binôme. Notre objectif : accompagner les petits commerçants locaux dans leur transition numérique. Pour légitimer cette démarche, nous avons défendu notre projet devant un jury Pépite et obtenu le statut d'étudiant-entrepreneur.",
-    "solution": "Nous avons tout construit de A à Z. J'ai piloté la direction artistique en concevant notre identité, nos cartes de visite pour la prospection, ainsi que les maquettes de notre site internet (actuellement en cours de finalisation sur WordPress). En parallèle, nous avons structuré un modèle économique clair. J'ai par ailleurs utilisé l'IA pour m'aider à affiner et structurer nos arguments de vente commerciaux.",
-    "bilanCritique": "Ce projet entrepreneurial prouve ma capacité à piloter la création d'une entreprise. Toutefois, je réalise aujourd'hui que nous avons passé beaucoup trop de temps à perfectionner notre propre image (logo, site web) au détriment de la recherche de clients. Si c'était à refaire, je commencerais à prospecter sur le terrain dès la première semaine avec une offre minimaliste, sans attendre que tout soit parfait.",
+    "context": "Dans le cadre de ma substitution de stage, j'ai co-fondé une agence digitale ciblant les petits commerçants locaux. L'objectif n'était pas un simple exercice académique, mais la création d'une véritable entreprise : choix du statut juridique, création de l'offre commerciale et conception de la direction artistique.",
+    "solution": "Initialement, j'ai passé plusieurs semaines à développer notre première marque, nommée \"B&M Digital\", incluant le logo et les premières maquettes de site web. Cependant, au moment du déploiement, j'ai constaté que ce nom était déjà saturé par la concurrence sur les moteurs de recherche. De plus, en analysant ma propre direction artistique, j'ai réalisé qu'elle était trop sombre et inadaptée pour rassurer des commerçants traditionnels. J'ai donc pris la décision radicale d'archiver tout ce travail pour pivoter vers \"L'Agence Grenadine\". J'ai repensé toute l'identité visuelle pour proposer une DA plus \"brute\", minimaliste et chaleureuse (rouge pourpre), rompant avec les codes bleus et gris très corporate du marché B2B local. Pour la partie technique, j'ai géré l'hébergement et le déploiement de notre nouveau site sous WordPress.",
+    "bilanCritique": "Ce projet m'a appris une règle d'or : passer des heures sur un travail ne justifie pas de s'entêter dans une mauvaise direction. À l'époque, j'avais foncé tête baissée dans la production. Aujourd'hui, avec cette expérience, je réalise toujours un audit stratégique complet (disponibilité du nom, adéquation de la DA avec la cible) avant d'ouvrir un logiciel de création.\n\nCette création d'entreprise m'a prouvé ma capacité à gérer des imprévus et à déployer une marque de A à Z. Toutefois, cette intensité m'a aussi permis de comprendre que la gestion opérationnelle quotidienne d'une agence digitale ne correspond plus à mes aspirations à long terme. J'ai donc décidé de me retirer stratégiquement de la gestion de L'Agence Grenadine en cédant les rênes à mon partenaire. Cela me permet d'utiliser cette agence comme un tremplin pour me consacrer pleinement à mes autres projets professionnels.",
     "validationAC": [
-      { "competence": "Entreprendre", "code": "AC35.01", "intitule": "Piloter un produit, un service ou une équipe" },
-      { "competence": "Entreprendre", "code": "AC35.03", "intitule": "Concevoir un projet d'entreprise innovante en définissant le nom, l'identité, la forme juridique et le ton" },
-      { "competence": "Entreprendre", "code": "AC35.04", "intitule": "Défendre un projet de manière convaincante" }
+      { "competence": "Entreprendre", "code": "AC35.03", "intitule": "Concevoir un projet d'entreprise innovante en définissant le nom, l'identité, la forme juridique et le ton de la marque." },
+      { "competence": "Entreprendre", "code": "AC35.01", "intitule": "Piloter un produit, un service ou une équipe." },
+      { "competence": "Développer", "code": "AC34.05", "intitule": "Maîtriser l'hébergement et le déploiement d'applications." }
     ],
     "visualProofs": {
       "mainMockup": "/assets/projects/agence-grenadine/main-mockup.png",
       "gallery": []
     },
+    "links": [
+      { "label": "Documents B&M Digital (Drive)", "url": "https://drive.google.com/drive/folders/1qosQkhyhrSBks9YPFyEuyw6_Z0yf4CeD?usp=sharing" },
+      { "label": "Documents Agence Grenadine (Drive)", "url": "https://drive.google.com/drive/folders/1pm-3qu8XiUfofjafV3bUOvJew39r_jjq?usp=sharing" },
+      { "label": "Maquettes Figma (Agence Grenadine)", "url": "https://www.figma.com/design/giRjcEUuWZdN57BjnjgVFM/Agence-Grenadine?node-id=85-182&t=UK3S1eEcIaNi3B8G-1" }
+    ],
     "iaEvaluation": {
       "used": true,
-      "inspiration": "Génération de pistes pour structurer le discours commercial.",
-      "optimization": "Aide à la formulation des arguments de vente pour convaincre les commerçants locaux.",
-      "reflection": "L'IA a été un véritable assistant commercial. Elle m'a permis de prendre du recul sur mon offre technique et de la traduire en bénéfices clairs et structurés pour mes futurs clients."
+      "inspiration": "Génération de structures de base (wireframes) avec l'IA Stitch pour contourner le syndrome de la page blanche.",
+      "optimization": "Accélération de la phase de prototypage UX/UI.",
+      "reflection": "J'ai utilisé l'IA (notamment Stitch) comme assistant de conception pour générer des structures de base (wireframes), ce qui m'a permis de contourner le syndrome de la page blanche et d'accélérer la phase de prototypage UX/UI."
     }
   },
   {
@@ -394,7 +399,10 @@
       "inspiration": "Utilisation de l'IA Stitch pour générer des idées d'interfaces rassurantes et adaptées au domaine médical.",
       "optimization": "Accélération de la phase de prototypage (maquettage) via l'IA.",
       "reflection": "L'IA est un excellent outil pour débloquer l'inspiration visuelle (moodboards, layouts), mais elle ne remplace pas le besoin vital de tester les interfaces avec de vraies utilisatrices (patientes) pour valider l'expérience."
-    }
+    },
+    "links": [
+      { "label": "Maquettes Figma (Soléa)", "url": "https://www.figma.com/design/w8l46AbwJjJQyHLWAHv7Bw/Solea---Centre-360?node-id=0-1&t=dfqX7IBybtgILJOA-1" }
+    ]
   },
   {
     "id": "moka-barber",

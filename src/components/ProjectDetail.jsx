@@ -73,14 +73,22 @@ const ProjectDetail = () => {
              ))}
              <span className="tag tag-annee">{project.year.toUpperCase()}</span>
            </div>
-           {project.link && (
-             <div className="project-link-wrapper">
-               <a href={project.link} target="_blank" rel="noopener noreferrer" className="project-link-btn">
-                 <ExternalLink size={20} />
-                 Voir le projet en ligne
-               </a>
-             </div>
-           )}
+            {(project.link || (project.links && project.links.length > 0)) && (
+              <div className="project-link-wrapper">
+                {project.link && (
+                  <a href={project.link} target="_blank" rel="noopener noreferrer" className="project-link-btn">
+                    <ExternalLink size={20} />
+                    Voir le projet en ligne
+                  </a>
+                )}
+                {project.links && project.links.map((lnk, idx) => (
+                  <a key={idx} href={lnk.url} target="_blank" rel="noopener noreferrer" className="project-link-btn">
+                    <ExternalLink size={20} />
+                    {lnk.label}
+                  </a>
+                ))}
+              </div>
+            )}
         </header>
 
         {/* Analyse de la Trace */}
